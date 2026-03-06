@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+title: Crossing Number Benchmark Dataset
+authors:
+  - family-names: Newcombe
+    given-names: Alex
+  - family-names: Haythorpe
+    given-names: Michael
+version: 1.0
+license: CC-BY-4.0
